@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""Read ST10F269 internal flash over the ASC0 UART bootstrap loader.
-
-Works independently of the ECU. The default is the complete 256 KiB flash;
---range selects individual regions. All output is raw binary, concatenated
-in the order of the requested ranges. The loader only reads flash.
-"""
+"""Read ST10F269 flash via ASC0 bootstrap and save a raw binary dump."""
 
 from __future__ import annotations
 
